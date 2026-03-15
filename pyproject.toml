@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "pod2m4b"
+version = "0.1.0"
+description = "Convert podcast episodes to an M4B audiobook with chapters"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "click>=8.0",
+    "pyyaml>=6.0",
+    "requests>=2.28",
+    "tqdm>=4.64",
+    "mutagen>=1.46",
+]
+
+[project.scripts]
+pod2m4b = "pod2m4b.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pod2m4b*"]

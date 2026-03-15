@@ -1,0 +1,17 @@
+# pod2m4b configuration example
+title: "My Podcast Audiobook"
+author: "Podcast Author"
+narrator: "Jane Doe"          # optional
+year: 2024                    # optional
+cover: "cover.jpg"            # optional, path relative to this file
+output: "my_audiobook.m4b"   # output filename
+
+episodes:
+  - title: "Episode 1: Introduction"
+    url: "https://example.com/podcast/ep1.mp3"
+
+  - title: "Episode 2: Deep Dive"
+    url: "https://example.com/podcast/ep2.mp3"
+
+  - title: "Episode 3: Conclusion"
+    url: "https://example.com/podcast/ep3.mp3"
